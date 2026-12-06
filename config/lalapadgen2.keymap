@@ -64,7 +64,7 @@
 &kp A      &kp S           &kp D         &kp F        &kp G                                &kp H      &lt 2 J    &kp K           &kp L           &mt2 QUESTION MINUS
 &kp Z      &kp X           &kp C         &kp V        &kp B                                &kp N      &kp M      &kp COMMA       &kp PERIOD      &kp SLASH
 &kp LCTRL  &kp LEFT_SHIFT  &kp LEFT_ALT  &lt 1 SPACE  &kp SPACE  &kp ENTER  &kp BACKSPACE  &kp ENTER  &kp ENTER  &kp LANGUAGE_2  &kp LANGUAGE_1  &kp BACKSLASH
-           &kp F2          &kp RIGHT     &kp DOWN     &kp LEFT   &kp UP     &kp UP         &kp LEFT   &kp DOWN   &kp RIGHT       &kp F2
+           &mkp LCLK       &kp RIGHT     &kp DOWN     &kp LEFT   &kp UP     &kp UP         &kp LEFT   &kp DOWN   &kp RIGHT       &mkp LCLK
 &mkp LCLK  &mkp RCLK       &mkp MCLK                                                                             &mkp LCLK       &mkp RCLK       &mkp MCLK
 &mkp MB4   &mkp MB5        &kp LG(TAB)   &kp LG(D)    &kp LCTRL                            &mkp MB4   &mkp MB5   &kp LG(TAB)     &kp LG(D)       &kp LCTRL
             >;
